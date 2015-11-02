@@ -10,3 +10,6 @@ Welcome to the bmb497f wiki!
 [De Novo Repeat Classification and Fragment Assembly (Pevzner 2004)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC515325/pdf/0141786.pdf)
 
 [Scaling metagenome sequence assembly with probabilistic de Bruin graphs (Pell 2012)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3421212/pdf/pnas.1121464109.pdf)
+
+# De Bruijn graph construction
+[Original paper](http://www.dwc.knaw.nl/DL/publications/PU00018235.pdf)
